@@ -1,0 +1,136 @@
+{
+ "format": "1",
+ "name": "Beta 1.8",
+ "build": 108,
+ "tag": "beta-1.8",
+ "date": "2027-01-02",
+ "notes": "Two new apps. syncSU keeps folders the same on the console, your PC and your server, together with Syncthing: it finds them on the network, suggests the folders, and you say yes once on the other side. It works while it is open. fileSU looks through the SD card: read, rename, move, copy and delete, with system files protected and two questions before anything is deleted. What you draw in flipSU now lives in /custom/flipSU, which no pack empties; earlier drawings move there by themselves. Both new apps were tested on a PC and with the real Syncthing, not on a console yet.",
+ "files": [
+  {
+   "path": "/atmosphere/contents/00FF0000B0057C10/exefs.nsp",
+   "asset": "01-00FF0000B0057C10-exefs.nsp",
+   "size": 73482,
+   "sha256": "201c14be72410ed84d28ca0e50ccdbd47b630f0c67295d184b7ff6705fd3c348"
+  },
+  {
+   "path": "/atmosphere/contents/00FF0000B0057C10/toolbox.json",
+   "asset": "02-00FF0000B0057C10-toolbox.json",
+   "size": 77,
+   "sha256": "e128ef3f5fa6c3cd693c2e06f1713930b533d8b88ccb6cba1201dd716cb0d467"
+  },
+  {
+   "path": "/switch/boostchu/boostchu.nro",
+   "asset": "03-boostsu-boostsu.nro",
+   "size": 10913217,
+   "sha256": "b742c157aa7b4968577364366a3b8b59d656de9d4a19ee0ec8f23efed7284ef2"
+  },
+  {
+   "path": "/switch/cheatchu/cheatchu.nro",
+   "asset": "04-cheatsu-cheatsu.nro",
+   "size": 11297396,
+   "sha256": "848ce4c1cbf5a85ff3cca989508e7a3c8e97e832eee56ecde3949f17db058fb5"
+  },
+  {
+   "path": "/switch/switchu/filesu.nro",
+   "asset": "05-filesu-filesu.nro",
+   "size": 10896507,
+   "sha256": "275a5e10e7d16f3c71e8232496e1e92cbe48429b08448fb15b6dc2569c8d5f2c"
+  },
+  {
+   "path": "/switch/flipnotchu/flipnotchu.nro",
+   "asset": "06-flipsu-flipsu.nro",
+   "size": 11075406,
+   "sha256": "f168f336472903790763399f36aae12f4c9bafc51a71540829fbcc9df821d3c7"
+  },
+  {
+   "path": "/switch/logbook/logbook.nro",
+   "asset": "07-logbook-logbook.nro",
+   "size": 10909097,
+   "sha256": "9b05f8e3698a5023b99c9622b09655ffc31c744aa2e48bd986ce24b5c5a80e0e"
+  },
+  {
+   "path": "/switch/switchu/switchu.nro",
+   "asset": "08-swiisu-swiisu.nro",
+   "size": 15774215,
+   "sha256": "7eaaf2e6b5aa2c21c580c4d36bd2ef179f3edfd70271220fa6f3863488a0c1c7"
+  },
+  {
+   "path": "/switch/switchu-updates/switchu-updates.nro",
+   "asset": "09-swiisu-updater-swiisu-updater.nro",
+   "size": 11374972,
+   "sha256": "df6c530ceffd86820d0bf6ac0e3481f0b4eb2bee01d1e10da65f21c92ed7af6b"
+  },
+  {
+   "path": "/switch/switchu/syncsu.nro",
+   "asset": "10-syncsu-syncsu.nro",
+   "size": 11951211,
+   "sha256": "5bf73ce415b238a1c139c2e6a62285ce8b9b2164fcef97c95a8387db7c2c4ddb"
+  },
+  {
+   "path": "/switch/tico-nect/tico-nect.nro",
+   "asset": "11-tico-nect-tico-nect.nro",
+   "size": 11201513,
+   "sha256": "dbeb82da32e8676a491b60f06b943c5ec6f26aba9241b2a2fdba9250061c38db"
+  },
+  {
+   "path": "/ulaunch/bin/uLoader/applet/main",
+   "asset": "12-applet-main",
+   "size": 174450,
+   "sha256": "c87b9b9929c09728f6b1280206e9b2024f0ca774bb59cc7e4c959ba52102eafe"
+  },
+  {
+   "path": "/ulaunch/bin/uLoader/applet/main.npdm",
+   "asset": "13-applet-main.npdm",
+   "size": 992,
+   "sha256": "0e7d798d1fda202795f96e29d3dc99be6d4ea79563443b9dc9dc833b80903d76"
+  },
+  {
+   "path": "/ulaunch/bin/uLoader/application/main",
+   "asset": "14-application-main",
+   "size": 174450,
+   "sha256": "c87b9b9929c09728f6b1280206e9b2024f0ca774bb59cc7e4c959ba52102eafe"
+  },
+  {
+   "path": "/ulaunch/bin/uLoader/application/main.npdm",
+   "asset": "15-application-main.npdm",
+   "size": 988,
+   "sha256": "15b995eb4bd3f90a40e808e3eba2ad123ecc969690a8a3d6a4e21b984aa7365e"
+  },
+  {
+   "path": "/ulaunch/bin/uMenu/main",
+   "asset": "16-uMenu-main",
+   "size": 7314780,
+   "sha256": "94cfb7055211ed2aec85681999f89a610838c08abf432430582c47f0ecb0a986"
+  },
+  {
+   "path": "/ulaunch/bin/uMenu/main.npdm",
+   "asset": "17-uMenu-main.npdm",
+   "size": 964,
+   "sha256": "da38f10e2c556ec8246267c977abc75516d1adafea90b102eb63f60f55d8111f"
+  },
+  {
+   "path": "/ulaunch/bin/uMenu/romfs.bin",
+   "asset": "18-uMenu-romfs.bin",
+   "size": 4094652,
+   "sha256": "063921aeb964d70305d16102e7f00bbe1462cdf9cb29c5f200121e05ededef01"
+  },
+  {
+   "path": "/ulaunch/bin/uMenu/swiisu",
+   "asset": "19-uMenu-swiisu",
+   "size": 15,
+   "sha256": "6227283950bde8fd79e4636eaa9d9541092d5355ff878c375dfa3b490357b2b4"
+  },
+  {
+   "path": "/ulaunch/bin/uSystem/exefs.nsp",
+   "asset": "20-uSystem-exefs.nsp",
+   "size": 599417,
+   "sha256": "96fed4ed54f40cbb91ec489a003562ed2002926d41948503c836c0ea157d1cd6"
+  },
+  {
+   "path": "/ulaunch/bin/uMenu/switchu",
+   "asset": "19-uMenu-swiisu",
+   "size": 15,
+   "sha256": "6227283950bde8fd79e4636eaa9d9541092d5355ff878c375dfa3b490357b2b4"
+  }
+ ]
+}
